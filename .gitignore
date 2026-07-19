@@ -1,0 +1,19 @@
+# Build outputs and release archives
+output/
+*.exe
+*.zip
+*.vvp
+*.vcd
+
+# Bundled third-party simulator binaries
+vendor/
+
+# Local test artifacts
+tmp/
+*.png
+
+# Editor and OS files
+.vs/
+*.user
+Thumbs.db
+Desktop.ini

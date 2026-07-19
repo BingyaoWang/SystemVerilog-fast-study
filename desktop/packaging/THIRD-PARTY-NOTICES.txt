@@ -1,0 +1,13 @@
+SV Sprint - Third-Party Notices
+===============================
+
+Icarus Verilog
+--------------
+Version: 12.0 development snapshot, commit 2693dd32b (Windows x64 package dated 2022-06-11)
+Project: https://github.com/steveicarus/iverilog
+Windows package: https://bleyer.org/icarus/
+License: GNU General Public License, version 2 or later
+
+The corresponding Icarus Verilog source archive and a copy of its license are included in this third_party directory. SV Sprint launches Icarus Verilog as a separate local process and is not based on Icarus source code.
+
+The Windows package also contains runtime libraries from the MinGW/MSYS ecosystem. Their respective copyright and license terms continue to apply. No warranty is provided for third-party software.
